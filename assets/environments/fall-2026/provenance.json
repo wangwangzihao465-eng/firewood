@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "terrain.glb": {
+      "workingSource": "..\\codex\\working-assets\\environments\\fall\\mobile-v11\\fall-mobile-meshopt.glb",
+      "sha256": "2909a12d68d6146db683bf1843d9c35dcb7b6f6c86ab21ebc385b46ed9b948fc"
+    },
+    "leaves.ktx2": {
+      "workingSource": "..\\codex\\working-assets\\environments\\fall\\leaves-photo-1108-v1\\graded-atlas-v2\\leaves-rgba.ktx2",
+      "sha256": "c451e4781f52a70a328fee7edd1e6ebf13dd35b4c1dabb25e6bc4415ec35b1a9"
+    },
+    "leaf-masks.json": {
+      "workingSource": "..\\codex\\working-assets\\environments\\fall\\leaves-photo-1108-v1\\graded-atlas-v2\\leaf-support-masks.json",
+      "sha256": "4c153846c87906e8bd63d78d1bfe65fd82005b21fd2eb4d15f82dc14103789f6"
+    }
+  },
+  "leafRecipe": "leaves-photo-1108-v1/graded-atlas-v2/provenance.json",
+  "terrainRecipe": "mobile-v11/validation.json"
+}

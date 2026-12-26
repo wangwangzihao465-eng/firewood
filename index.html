@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="description" content="轻点连劈，再点暂停，拖动旋转。" />
+  <title>自在劈柴</title>
+  <link rel="icon" type="image/png" href="./assets/favico-gVEU8cwR.png" />
+  <script type="module" crossorigin src="./assets/index-Dt73gEYG.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-pinata.es-DPov7nK5.js">
+  <link rel="modulepreload" crossorigin href="./assets/dist-ftMFAyxR.js">
+  <link rel="modulepreload" crossorigin href="./assets/platform-UKjqGW2W.js">
+  <link rel="modulepreload" crossorigin href="./assets/definitions-DlpntO5o.js">
+  <link rel="modulepreload" crossorigin href="./assets/definitions-BdWVgBTV.js">
+  <link rel="modulepreload" crossorigin href="./assets/woodpileLod-CzYTWofn.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BD5AOwYN.css">
+</head>
+
+<body>
+  <div id="menu-scrim" class="menu-scrim" hidden></div>
+
+  <div id="menu-shell" class="menu-shell">
+    <div id="menu-panel" class="menu-panel" aria-hidden="true">
+      <div id="menu-main-view" class="menu-view">
+        <button id="view-woodpile" class="menu-row woodpile-menu-row" type="button">
+          <span>My Woodpile</span>
+          <span class="menu-shape-progress" aria-hidden="true">
+            <svg data-menu-shape="triangle" viewBox="0 0 24 24"><path d="M12 3L21 20H3Z" /></svg>
+            <svg data-menu-shape="square" viewBox="0 0 24 24"><path d="M4 4H20V20H4Z" /></svg>
+            <svg data-menu-shape="pentagon" viewBox="0 0 24 24"><path d="M12 2.5L21 9.2L17.6 20.5H6.4L3 9.2Z" /></svg>
+          </span>
+        </button>
+        <div class="paid-feature-grid">
+          <div class="paid-feature-list">
+            <button id="view-leaderboards" class="menu-row paid-feature" type="button" disabled>
+              Leaderboards
+            </button>
+            <button id="view-achievements" class="menu-row paid-feature" type="button" disabled>
+              Achievements
+            </button>
+            <button id="wood-types-open" class="menu-row paid-feature wood-types-menu-row" type="button" disabled>
+              <span>Wood types</span>
+              <span id="wood-types-new" class="notification-badge has-notification" hidden aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2Z" /></svg>
+              </span>
+            </button>
+            <button id="environments-open" class="menu-row paid-feature wood-types-menu-row" type="button" disabled><span>Environments</span><span id="environments-new" class="notification-badge has-notification" hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2Z" /></svg></span></button>
+          </div>
+
+          <button id="unlock-features" class="unlock-features" type="button" aria-label="Unlock Best Shapes, leaderboards, achievements, wood types, and environments">
+            <svg class="lock-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7.5 10V7.5a4.5 4.5 0 0 1 9 0V10M6 10h12v10H6z" />
+            </svg>
+            <span class="unlock-label">Unlock</span>
+            <span id="unlock-price" class="unlock-price">&hellip;</span>
+          </button>
+        </div>
+
+        <div class="menu-divider" role="separator" aria-label="Settings"></div>
+
+        <button id="settings-open" class="menu-row" type="button">Settings</button>
+
+        <button id="about-open" class="menu-row" type="button">About</button>
+        <button id="restore-purchases" class="menu-row restore-purchases" type="button">Restore Purchases</button>
+
+        <button id="development-entitlement" class="development-entitlement" type="button" hidden>
+          Browser preview: locked
+        </button>
+        <button id="play-games-sign-in" class="menu-row account-row" type="button" hidden>Sign in to Play Games</button>
+        <p id="game-account-status" class="account-status" role="status" hidden></p>
+      </div>
+
+      <div id="menu-environment-view" class="menu-view settings-view" hidden>
+        <button id="environments-back" class="about-back" type="button" aria-label="Back to menu">
+          <svg class="menu-back-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12H4M10 6l-6 6 6 6" /></svg>
+          <span>Menu</span>
+        </button>
+        <h2>Environments</h2><p id="environment-help" class="wood-help" role="status">Choose your environment.</p>
+        <div id="environment-rows" role="radiogroup" aria-label="Environment"></div>
+        <div id="environment-preview-controls" class="wood-preview-controls" hidden>
+          <p id="environment-preview-status">Developer preview · Saves stay unchanged.</p>
+          <button id="environment-preview-locked" class="menu-row" type="button">Preview locked Fall 2026</button>
+          <button id="environment-preview-unlock" class="menu-row" type="button" hidden>Preview unlock</button>
+          <button id="environment-preview-switch" class="menu-row" type="button">Test environment switch</button>
+          <button id="environment-reload" class="menu-row" type="button">Reload exported Fall settings</button>
+          <button id="environment-preview-end" class="menu-row" type="button" hidden>End preview</button>
+        </div>
+      </div>
+      <div id="menu-wood-view" class="menu-view settings-view" hidden>
+        <button id="wood-types-back" class="about-back" type="button" aria-label="Back to menu">
+          <svg class="menu-back-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6" /></svg><span>Menu</span>
+        </button>
+        <h2>Wood types</h2>
+        <p class="wood-help">Choose which woods can spawn.</p>
+        <div id="wood-type-rows"></div>
+        <div id="wood-preview-controls" class="wood-preview-controls" hidden>
+          <p id="wood-preview-status">Developer preview · Saves stay unchanged.</p>
+          <button id="wood-preview-locked" class="menu-row" type="button">Preview locked Ash</button>
+          <button id="wood-preview-unlock" class="menu-row" type="button" hidden>Preview unlock</button>
+          <button id="wood-preview-end" class="menu-row" type="button" hidden>End preview</button>
+        </div>
+      </div>
+      <div id="menu-settings-view" class="menu-view settings-view" hidden>
+        <button id="settings-back" class="about-back" type="button" aria-label="Back to menu">
+          <svg class="menu-back-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12H4M10 6l-6 6 6 6" /></svg>
+          <span>Menu</span>
+        </button>
+        <h2>Settings</h2>
+        <button id="haptics-toggle" class="menu-row setting-row" type="button" role="switch" aria-checked="true">
+          <span>Haptics</span>
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+        </button>
+
+        <button id="camera-shake-toggle" class="menu-row setting-row" type="button" role="switch" aria-checked="true">
+          <span>Camera shake</span>
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+        </button>
+
+        <button id="sound-toggle" class="menu-row setting-row" type="button" role="switch" aria-checked="true">
+          <span>Sound</span>
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+        </button>
+
+        <button id="ambience-toggle" class="menu-row setting-row" type="button" role="switch" aria-checked="true">
+          <span>Ambience</span>
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+        </button>
+
+      </div>
+
+      <div id="menu-about-view" class="menu-view about-view" hidden>
+        <button id="about-back" class="about-back" type="button" aria-label="Back to menu">
+          <svg class="menu-back-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12H4M10 6l-6 6 6 6" /></svg>
+          <span>Menu</span>
+        </button>
+        <h2><button id="developer-tools-toggle" class="about-title-button" type="button">Firewood Splitting Simulator</button></h2>
+        <p>Made from 3D scans of my actual yard, stump, wood, and axe, as well as my own axe motions and splitting sounds.</p>
+        <div class="about-links">
+          <a href="https://www.instagram.com/shapiro500/" target="_blank" rel="noopener noreferrer">by Gavin Shapiro</a>
+          <a href="https://screen.toys" target="_blank" rel="noopener noreferrer">More Screen Toys</a>
+        </div>
+        <button id="copy-save-diagnostics" class="save-diagnostics-button" type="button" hidden>Copy save diagnostics</button>
+        <textarea id="save-diagnostics-text" class="save-diagnostics-text" aria-label="Save diagnostics report" rows="7" readonly hidden></textarea>
+        <div class="about-meta">
+          <button id="diagnostics-toggle" class="version-label" type="button" aria-label="Version 1.0.2">Version 1.0.2</button>
+          <span aria-hidden="true">·</span>
+          <a href="https://screen.toys/firewood/privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu-panel">
+      <span class="menu-toggle-line"></span>
+      <span class="menu-toggle-line"></span>
+      <span class="menu-toggle-line"></span>
+      <span id="menu-best-shape-badge" class="notification-badge menu-best-shape-badge" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path data-badge-shape="triangle" d="M12 3L21 20H3Z" />
+          <path data-badge-shape="square" d="M4 4H20V20H4Z" />
+          <path data-badge-shape="pentagon" d="M12 2.5L21 9.2L17.6 20.5H6.4L3 9.2Z" />
+          <path data-badge-shape="unlock" d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2Z" />
+        </svg>
+      </span>
+    </button>
+  </div>
+
+  <section id="pile-view" class="pile-view" hidden aria-labelledby="pile-title">
+    <div class="pile-statistics">
+      <h1 id="pile-title" class="pile-sentence">
+        <span class="pile-phrase">You’ve split</span>
+        <span id="pile-piece-count" class="pile-count">0</span>
+        <span class="pile-phrase"><span id="pile-piece-label">pieces</span> of firewood</span>
+      </h1>
+    </div>
+
+    <section id="best-shapes-page" class="best-shapes-page" aria-labelledby="best-shapes-title" hidden>
+      <header class="best-shapes-heading">
+        <h1 id="best-shapes-title">Best Shapes</h1>
+        <p id="best-shapes-average" hidden>Average accuracy: <span data-best-shapes-average-value></span></p>
+      </header>
+      <div id="best-shapes-premium" class="best-shapes-premium" hidden>
+        <svg class="lock-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M7.5 10V7.5a4.5 4.5 0 0 1 9 0V10M6 10h12v10H6z" />
+        </svg>
+        <p>Collect your Best Shapes with Premium</p>
+        <button id="best-shapes-unlock" class="best-shapes-unlock" type="button">
+          <span id="best-shapes-unlock-label">Unlock Premium</span>
+          <span id="best-shapes-unlock-price"></span>
+        </button>
+      </div>
+      <div class="best-shape-card best-shape-pentagon" data-best-shape-card="pentagon">
+        <div class="best-shape-caption" hidden><span>Best Pentagon</span><span data-best-shape-value="pentagon">—</span></div>
+      </div>
+      <div class="best-shape-card best-shape-triangle" data-best-shape-card="triangle">
+        <div class="best-shape-caption" hidden><span>Best Triangle</span><span data-best-shape-value="triangle">—</span></div>
+      </div>
+      <div class="best-shape-card best-shape-square" data-best-shape-card="square">
+        <div class="best-shape-caption" hidden><span>Best Square</span><span data-best-shape-value="square">—</span></div>
+      </div>
+    </section>
+    <button id="pile-scroll-cue" class="pile-scroll-cue" type="button" aria-label="View Best Shapes">
+      <span class="pile-shape-progress">
+        <svg data-pile-shape="triangle" viewBox="0 0 24 24"><path d="M12 3L21 20H3Z" /></svg>
+        <svg data-pile-shape="square" viewBox="0 0 24 24"><path d="M4 4H20V20H4Z" /></svg>
+        <svg data-pile-shape="pentagon" viewBox="0 0 24 24"><path d="M12 2.5L21 9.2L17.6 20.5H6.4L3 9.2Z" /></svg>
+      </span>
+      <svg class="pile-scroll-chevron" viewBox="0 0 72 24" focusable="false">
+        <path d="M5 5l31 15L67 5" />
+      </svg>
+    </button>
+    <div class="pile-page-dots" aria-label="Woodpile pages">
+      <button type="button" data-pile-page="pile" class="active" aria-label="View woodpile"></button>
+      <button type="button" data-pile-page="shapes" aria-label="View best shapes"></button>
+    </div>
+
+    <div id="pile-test-panel" class="pile-test-panel" hidden role="dialog" aria-labelledby="pile-test-title">
+      <div id="pile-test-title" class="pile-test-title">Woodpile test</div>
+      <p class="pile-test-note">Preview only. Saved wood and unlocks stay unchanged.</p>
+      <label class="pile-test-input-label" for="pile-test-lod">Model detail</label>
+      <select id="pile-test-lod" class="pile-test-input">
+        <option value="auto">Auto</option>
+        <option value="0">100%</option>
+        <option value="1">50%</option>
+        <option value="2">25%</option>
+        <option value="3">~16%</option>
+      </select>
+      <label class="pile-test-input-label" for="pile-test-count">Firewood pieces</label>
+      <input id="pile-test-count" class="pile-test-input" type="number" inputmode="numeric" min="0" max="100000" step="1" value="1000" />
+      <div class="pile-test-presets" aria-label="Test count presets">
+        <button type="button" data-pile-test-count="500">500</button>
+        <button type="button" data-pile-test-count="1000">1,000</button>
+        <button type="button" data-pile-test-count="2000">2,000</button>
+        <button type="button" data-pile-test-count="5000">5,000</button>
+        <button type="button" data-pile-test-count="7500">7,500</button>
+        <button type="button" data-pile-test-count="10000">10,000</button>
+        <button type="button" data-pile-test-count="15000">15,000</button>
+        <button type="button" data-pile-test-count="25000">25,000</button>
+      </div>
+      <div class="pile-test-actions">
+        <button id="pile-test-actual" type="button">Use actual count</button>
+        <button id="pile-test-apply" type="button">Build / replay</button>
+      </div>
+      <p class="pile-test-note">Changing detail replays the pile at the same angle. FPS is measured for 12 seconds: construction and settled pile separately.</p>
+      <details>
+        <summary class="pile-test-note">Saved-data resets…</summary>
+      <div class="pile-test-reset-actions" aria-label="Testing data resets">
+        <button id="pile-test-reset-achievements" type="button">Reset Achievements</button>
+        <button id="pile-test-reset-lifetime" type="button">Reset Lifetime Total</button>
+        <button id="pile-test-clear-shapes" type="button">Reset Best Shapes</button>
+        <button id="pile-test-reset-all" class="pile-test-reset-all" type="button">Reset All Test Progress</button>
+      </div>
+      </details>
+      <button id="pile-test-close" class="pile-test-close" type="button" aria-label="Close pile animation test">&times;</button>
+    </div>
+    <div id="pile-test-metrics" class="pile-test-metrics" hidden></div>
+    <button id="back-to-chopping" class="back-to-chopping" type="button">
+      <svg class="menu-back-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12H4M10 6l-6 6 6 6" /></svg>
+      <span>Back to splitting</span>
+    </button>
+  </section>
+
+  <div id="scene-transition" class="scene-transition" hidden aria-hidden="true"></div>
+
+  <div id="ui-status" class="ui-status" role="status" aria-live="polite"></div>
+  <div id="best-shape-status" class="best-shape-status" role="status" aria-live="polite"></div>
+  <pre id="performance-diagnostics" class="performance-diagnostics" hidden aria-live="off"></pre>
+  <pre id="achievement-diagnostics" class="achievement-diagnostics" hidden aria-live="off"></pre>
+
+  <div id="loading">
+    <div class="loading-inner">
+      <div class="loading-text">Loading assets…</div>
+      <div class="loading-count" id="loading-count">0%</div>
+      <div class="loading-bar-track">
+        <div class="loading-bar-fill" id="loading-bar"></div>
+      </div>
+    </div>
+  </div>
+  <div id="hint-overlay" class="hint-overlay" style="display:none;">
+    <div class="hint-inner">
+      <div class="hint-line hint-rotate">
+        <svg class="menu-back-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12H4M10 6l-6 6 6 6" /></svg>
+        <span>Drag to rotate</span>
+        <svg class="menu-back-arrow hint-arrow-right" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12H4M10 6l-6 6 6 6" /></svg>
+      </div>
+      <span class="hint-separator">&#10022;</span>
+      <div class="hint-line hint-action">Click to split</div>
+    </div>
+  </div>
+</body>
+
+</html>

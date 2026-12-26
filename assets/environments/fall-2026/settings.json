@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "fall-2026",
+  "assetRevision": "mobile-v11-leaves-v2",
+  "lighting": {
+    "sunAzimuth": 316,
+    "sunElevation": 30,
+    "sunIntensity": 5,
+    "ambientIntensity": 2,
+    "gobo1Scale": 12,
+    "gobo1Distance": 3,
+    "gobo1Lateral": -1.7,
+    "gobo1Vertical": -0.8,
+    "gobo2Scale": 12,
+    "gobo2Distance": 5,
+    "gobo2Lateral": 3.3,
+    "gobo2Vertical": -1.4,
+    "goboSwayDegrees": 1,
+    "goboSwaySpeed": 0.05,
+    "goboVideoSpeed": 1,
+    "sunColor": "#ffecc2",
+    "ambientColor": "#b6cbfb",
+    "gobo": true,
+    "dof": true
+  },
+  "leaves": {
+    "leafCount": 1200,
+    "leafFallingCount": 10,
+    "leafReplenishCount": 5,
+    "leafWind": 2,
+    "leafSpeed": 1.5,
+    "leafTurbulence": 2,
+    "leafCurl": 2,
+    "leafTranslucency": 2,
+    "leaves": true,
+    "fallingLeaves": true,
+    "leafShadows": true
+  },
+  "pileAo": true
+}

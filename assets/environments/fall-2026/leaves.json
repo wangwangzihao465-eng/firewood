@@ -1,0 +1,361 @@
+{
+  "atlasSize": [
+    1024,
+    1024
+  ],
+  "sourceDescription": "32 approved Nov 8 photographic leaf cutouts",
+  "leaves": [
+    {
+      "id": 0,
+      "candidateId": "L01",
+      "atlasRectPixels": [
+        565,
+        207,
+        153,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 1,
+      "candidateId": "L02",
+      "atlasRectPixels": [
+        8,
+        406,
+        177,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 2,
+      "candidateId": "L03",
+      "atlasRectPixels": [
+        386,
+        8,
+        162,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 3,
+      "candidateId": "L04",
+      "atlasRectPixels": [
+        564,
+        8,
+        154,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 4,
+      "candidateId": "L05",
+      "atlasRectPixels": [
+        734,
+        8,
+        183,
+        152
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 5,
+      "candidateId": "L08",
+      "atlasRectPixels": [
+        201,
+        406,
+        169,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 6,
+      "candidateId": "L09",
+      "atlasRectPixels": [
+        8,
+        605,
+        176,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 7,
+      "candidateId": "L10",
+      "atlasRectPixels": [
+        199,
+        804,
+        173,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 8,
+      "candidateId": "L12",
+      "atlasRectPixels": [
+        726,
+        804,
+        139,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 9,
+      "candidateId": "L13",
+      "atlasRectPixels": [
+        734,
+        344,
+        183,
+        151
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 10,
+      "candidateId": "L14",
+      "atlasRectPixels": [
+        8,
+        8,
+        182,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 11,
+      "candidateId": "L15",
+      "atlasRectPixels": [
+        200,
+        605,
+        171,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 12,
+      "candidateId": "L16",
+      "atlasRectPixels": [
+        388,
+        804,
+        153,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 13,
+      "candidateId": "L17",
+      "atlasRectPixels": [
+        387,
+        605,
+        165,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 14,
+      "candidateId": "L18",
+      "atlasRectPixels": [
+        8,
+        207,
+        180,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 15,
+      "candidateId": "L19",
+      "atlasRectPixels": [
+        206,
+        8,
+        164,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 16,
+      "candidateId": "L21",
+      "atlasRectPixels": [
+        881,
+        511,
+        129,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 17,
+      "candidateId": "L22",
+      "atlasRectPixels": [
+        568,
+        605,
+        146,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 18,
+      "candidateId": "L23",
+      "atlasRectPixels": [
+        568,
+        406,
+        147,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 19,
+      "candidateId": "L24",
+      "atlasRectPixels": [
+        557,
+        804,
+        153,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 20,
+      "candidateId": "L25",
+      "atlasRectPixels": [
+        730,
+        605,
+        130,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 21,
+      "candidateId": "L26",
+      "atlasRectPixels": [
+        8,
+        804,
+        175,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 22,
+      "candidateId": "L33",
+      "atlasRectPixels": [
+        881,
+        817,
+        128,
+        88
+      ],
+      "relativeScale": 0.7
+    },
+    {
+      "id": 23,
+      "candidateId": "L34",
+      "atlasRectPixels": [
+        731,
+        511,
+        128,
+        69
+      ],
+      "relativeScale": 0.7
+    },
+    {
+      "id": 24,
+      "candidateId": "L35",
+      "atlasRectPixels": [
+        881,
+        710,
+        128,
+        91
+      ],
+      "relativeScale": 0.7
+    },
+    {
+      "id": 25,
+      "candidateId": "L38",
+      "atlasRectPixels": [
+        386,
+        406,
+        166,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 26,
+      "candidateId": "L39",
+      "atlasRectPixels": [
+        881,
+        921,
+        128,
+        68
+      ],
+      "relativeScale": 0.7
+    },
+    {
+      "id": 27,
+      "candidateId": "L44",
+      "atlasRectPixels": [
+        933,
+        8,
+        66,
+        128
+      ],
+      "relativeScale": 0.7
+    },
+    {
+      "id": 28,
+      "candidateId": "L45",
+      "atlasRectPixels": [
+        933,
+        152,
+        57,
+        128
+      ],
+      "relativeScale": 0.7
+    },
+    {
+      "id": 29,
+      "candidateId": "L49",
+      "atlasRectPixels": [
+        734,
+        176,
+        183,
+        152
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 30,
+      "candidateId": "L65",
+      "atlasRectPixels": [
+        389,
+        207,
+        160,
+        183
+      ],
+      "relativeScale": 1.0
+    },
+    {
+      "id": 31,
+      "candidateId": "L66",
+      "atlasRectPixels": [
+        204,
+        207,
+        169,
+        183
+      ],
+      "relativeScale": 1.0
+    }
+  ]
+}

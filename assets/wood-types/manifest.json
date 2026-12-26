@@ -1,0 +1,211 @@
+{
+  "status": "Approved runtime exports; preview connected, gameplay species selection not integrated",
+  "files": {
+    "red-maple/log2/bark_color.jpg": {
+      "source": "future_assets/red-maple/log2/color-matched/bark_color.jpg",
+      "bytes": 1473974,
+      "sha256": "759e41929696daa0c47de750eb9eb6cf92d25b59d59ab8ebde50696fed2ac62f",
+      "dimensions": [
+        2048,
+        1024
+      ]
+    },
+    "red-maple/log1/bark_color.jpg": {
+      "source": "future_assets/red-maple/log1/game-export-v3/bark_color.jpg",
+      "bytes": 1436143,
+      "sha256": "1aaa69c1b12ec1aaff437ad1bb536ae528956867ef9bdada1fe17c88db48ad21",
+      "dimensions": [
+        2048,
+        1024
+      ]
+    },
+    "red-maple/log1/bark_normal.png": {
+      "source": "future_assets/red-maple/log1/game-export-v3/bark_normal.png",
+      "bytes": 2055551,
+      "sha256": "0bb7ebf5584267f74692040d0c5ff04b4f3654abdd307bf379f3aa1a960a56b7",
+      "dimensions": [
+        2048,
+        1024
+      ]
+    },
+    "red-maple/log1/bark_ao.png": {
+      "source": "future_assets/red-maple/log1/game-export-v3/bark_ao.png",
+      "bytes": 226384,
+      "sha256": "a26d2ea77975cfc2b61b090ad59ddfa7c6a1a62026b7faebf90a7f11aa57f016",
+      "dimensions": [
+        1024,
+        512
+      ]
+    },
+    "red-maple/log1/bark_relief.json": {
+      "source": "future_assets/red-maple/log1/bake-v2/scan-radius.npy",
+      "bytes": 7138,
+      "sha256": "5645b53ff599567124fcb93ebd7124b374893d5cc4c3a564bf0581f253be3893",
+      "generation_report": "assets/wood-types/relief-generation.json"
+    },
+    "ash/full-bark/bark_color.jpg": {
+      "source": "future_assets/ash/full-bark-v2/ash_color.jpg",
+      "bytes": 1676922,
+      "sha256": "097f17aee9baca56ec6b9e3a03ad2461e5cd65f7a71dd92a35ad9f07da6ae6fa",
+      "dimensions": [
+        2048,
+        1024
+      ]
+    },
+    "ash/full-bark/bark_normal.png": {
+      "source": "future_assets/ash/full-bark-v2/ash_normal.png",
+      "bytes": 1556415,
+      "sha256": "3c382ab4997397d84a8bb491e2b8b8fb649f8bbf1c5c5ba047ba8794e18d7d56",
+      "dimensions": [
+        2048,
+        1024
+      ]
+    },
+    "ash/full-bark/bark_ao.png": {
+      "source": "future_assets/ash/full-bark-v2/ash_ao.png",
+      "bytes": 202074,
+      "sha256": "6ddbdc2451d54b0aaf0c5b7a4bd9c15ea3ba5c9501a78043b12dcca6acf6fc03",
+      "dimensions": [
+        1024,
+        512
+      ]
+    },
+    "ash/full-bark/bark_relief.json": {
+      "source": "future_assets/ash/bake-v2/scan-radius.npy",
+      "bytes": 7504,
+      "sha256": "d58fb656aa3d19eafef17d24349f87f0726337c6599d6bb6ceabce3783215901",
+      "generation_report": "assets/wood-types/relief-generation.json"
+    },
+    "ash/exposed/bark_color.jpg": {
+      "source": "future_assets/ash/clean-exposed-v2/ash_color.jpg",
+      "bytes": 1633580,
+      "sha256": "dfbe3a5944dd9d4e005917115050c859f82f3d2eb0b67b7a293f91ef81da6605",
+      "dimensions": [
+        2048,
+        1024
+      ]
+    },
+    "ash/exposed/bark_normal.png": {
+      "source": "future_assets/ash/clean-exposed-v2/ash_normal.png",
+      "bytes": 2142617,
+      "sha256": "61a229de0eb42e3aaa7d543e5ca94a963cfe214811436353d342e22f7c7f905a",
+      "dimensions": [
+        2048,
+        1024
+      ]
+    },
+    "ash/exposed/bark_ao.png": {
+      "source": "future_assets/ash/clean-exposed-v2/ash_ao.png",
+      "bytes": 187987,
+      "sha256": "83bbd11aac2ffab17303098e88ea6f8633fce0ccd21fc0114e63fafd5374f14b",
+      "dimensions": [
+        1024,
+        512
+      ]
+    },
+    "ash/exposed/bark_relief.json": {
+      "source": "future_assets/ash/bake-v2/scan-radius.npy",
+      "bytes": 7257,
+      "sha256": "0b60a0d8634c790740420817d0accb485cc34beaa5aa981ff6a6cff920ce25f0",
+      "generation_report": "assets/wood-types/relief-generation.json"
+    },
+    "ash/shared/top_color.jpg": {
+      "source": "future_assets/ash/top/photo-export-v3/ash_top.jpg",
+      "bytes": 621827,
+      "sha256": "ab1d4d2a4c9605424064734b693b3fe2fde8eddad7e747400a3e0daf8b3e8c99",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    "ash/shared/top_normal.png": {
+      "source": "future_assets/ash/top/photo-export-v3/ash_top_normal.png",
+      "bytes": 1299871,
+      "sha256": "1a83a24593852f8e598de4ab61fce497b4f75a92c63315d2fe84667281bb2c69",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    "ash/shared/inner_color.jpg": {
+      "source": "future_assets/ash/inner/photo-export-wide-edges-v1/ash_inner.jpg",
+      "bytes": 615850,
+      "sha256": "06660a05c65dfb1ef854fe07d294cd4387f8e2962e7e728cce20b28d9be0396e",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    "ash/shared/inner_normal.png": {
+      "source": "future_assets/ash/inner/photo-export-wide-edges-v1/ash_inner_normal.png",
+      "bytes": 1965839,
+      "sha256": "638ee41550dbb44921f7055f89ba368373897e286d6ef1b4cf840b2c996c99d1",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    }
+  },
+  "shared_existing_assets": {
+    "red_maple_log2_bark_normal": {
+      "path": "assets/bark_scan_normal.png",
+      "sha256": "5474e848c9d4a5933ffa79f80e6525c0f1e9705e9218ba8ffb507c311fe28806"
+    },
+    "red_maple_log2_bark_ao": {
+      "path": "assets/bark_scan_ao.png",
+      "sha256": "8121f8a8240096da38b74bdff58b5ed0297bcd802353b1e7ce0949f43da930b0"
+    },
+    "red_maple_log2_relief": {
+      "path": "src/generated/barkReliefData.js",
+      "sha256": "2bd0d3b2628720f989f749c4ade90dabac927e1bd1e589783ac7ae0404b55103",
+      "generation_report": "assets/wood-types/relief-generation.json"
+    },
+    "red_maple_top_color": {
+      "path": "assets/top.jpg",
+      "sha256": "7b1eb39b7a006c1c6f9eedeb4055ed7ebde35997e770b1e5bdb9db7c86fe32dd"
+    },
+    "red_maple_top_normal": {
+      "path": "assets/top_n.jpg",
+      "sha256": "369a4db6b981804d9edc62c098b30dda21bf709a2d2a8705104220b9021f0480"
+    },
+    "red_maple_inner_color": {
+      "path": "assets/insidegrain.jpg",
+      "sha256": "7ad387a580317e3ab26eabc753ee7e5bfe4d920f010684f105842a5943abcc51"
+    },
+    "red_maple_inner_normal": {
+      "path": "assets/insidegrain_n.jpg",
+      "sha256": "910ae6c3506568f1dfeb696d7f6953d96d7c6e6a07d2b2ad7bb4c80644581fcd"
+    }
+  },
+  "preview_settings": {
+    "bark_relief_meters": 0.01,
+    "bark_normal_scale": {
+      "red-maple-log2": [
+        2,
+        2
+      ],
+      "red-maple-log1": [
+        1,
+        1
+      ],
+      "ash-full-bark": [
+        1,
+        1
+      ],
+      "ash-exposed": [
+        1,
+        1
+      ]
+    },
+    "ash_top_and_inner_normal_scale": [
+      1,
+      1
+    ],
+    "maple_top_and_inner_normal_scale": [
+      1.5,
+      -1.5
+    ],
+    "ash_inner_normal_derivative_scale": 10,
+    "cut_face_shading": "planar (single-cut preview only; production splitter unchanged)"
+  }
+}

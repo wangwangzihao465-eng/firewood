@@ -1,0 +1,116 @@
+{
+  "rim_fade_fraction": 0,
+  "runtime_max_displacement_m": 0.01,
+  "notes": "Whole-log relief. Color, normal and AO maps unchanged; cap rims follow bark. Original working exports retained.",
+  "variants": {
+    "red-maple/log1": {
+      "tool": "tools/bark-bake/prepare_ash.py",
+      "source_dir": "future_assets/red-maple/log1/bake-v2",
+      "source_radius_sha256": "adc4ac1f7600febebdf47e7a5711c59d025ba4bf1fa5552370ce251110cb3a34",
+      "arguments": [
+        "--prefix",
+        "bark",
+        "--balance",
+        "local-rgb",
+        "--bottom-crop",
+        ".015",
+        "--neutralize-cool-shadows",
+        "--rim-fade-fraction",
+        "0"
+      ],
+      "relief": {
+        "filtered_peak_m": 0.010846055011974097,
+        "grid": [
+          64,
+          33
+        ],
+        "bytes": 2112,
+        "harmonics_removed": [
+          0,
+          1,
+          2
+        ],
+        "rim_fade_fraction": 0
+      },
+      "runtime_file": "assets/wood-types/red-maple/log1/bark_relief.json",
+      "sha256": "5645b53ff599567124fcb93ebd7124b374893d5cc4c3a564bf0581f253be3893"
+    },
+    "ash/full-bark": {
+      "tool": "tools/bark-bake/prepare_ash.py",
+      "source_dir": "future_assets/ash/bake-v2",
+      "source_radius_sha256": "fcaac0515e7f31329db4c63b6ecbcd428af71e268dd332d9fd2baf23e57c233a",
+      "arguments": [
+        "--repair-bark",
+        "--rim-fade-fraction",
+        "0"
+      ],
+      "relief": {
+        "filtered_peak_m": 0.009119391567308543,
+        "grid": [
+          64,
+          33
+        ],
+        "bytes": 2112,
+        "harmonics_removed": [
+          0,
+          1,
+          2
+        ],
+        "rim_fade_fraction": 0
+      },
+      "runtime_file": "assets/wood-types/ash/full-bark/bark_relief.json",
+      "sha256": "d58fb656aa3d19eafef17d24349f87f0726337c6599d6bb6ceabce3783215901"
+    },
+    "ash/exposed": {
+      "tool": "tools/bark-bake/prepare_ash.py",
+      "source_dir": "future_assets/ash/bake-v2",
+      "source_radius_sha256": "fcaac0515e7f31329db4c63b6ecbcd428af71e268dd332d9fd2baf23e57c233a",
+      "arguments": [
+        "--preserve-exposed",
+        "--rim-fade-fraction",
+        "0"
+      ],
+      "relief": {
+        "filtered_peak_m": 0.014292367504557103,
+        "grid": [
+          64,
+          33
+        ],
+        "bytes": 2112,
+        "harmonics_removed": [
+          0,
+          1,
+          2
+        ],
+        "rim_fade_fraction": 0
+      },
+      "runtime_file": "assets/wood-types/ash/exposed/bark_relief.json",
+      "sha256": "0b60a0d8634c790740420817d0accb485cc34beaa5aa981ff6a6cff920ce25f0"
+    },
+    "red-maple/log2": {
+      "tool": "tools/bark-bake/prepare_relief.py",
+      "depth_dir": "future_assets/bark-relief",
+      "registration": "future_assets/bark-bake-fitted/registration.npz",
+      "rim_fade_fraction": 0,
+      "runtime_file": "src/generated/barkReliefData.js",
+      "source_depth_sha256": "4dbe1396cc70ae1afcd77a8c6b1b3975570412fd146fcce332c146eedc158769",
+      "registration_sha256": "a8b17e4463b8b2fcca0457a8d6d8a2240ed8babb7e52e6f593edfca7224288ac",
+      "removed_circumferential_harmonics": [
+        0,
+        1,
+        2
+      ],
+      "gaussian_sigma_pixels_y_x": [
+        20.8,
+        10.4
+      ],
+      "filtered_scan_peak_m_before_normalizing": 0.004989643498374266,
+      "table_width_height": [
+        64,
+        33
+      ],
+      "table_bytes": 2112,
+      "output_sha256": "2bd0d3b2628720f989f749c4ade90dabac927e1bd1e589783ac7ae0404b55103"
+    }
+  }
+}
